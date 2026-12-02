@@ -2,7 +2,7 @@
 
 Authors: Abhishek Kumar, Chetna Shukla, Md Daniyal, Shruti Aggarwal, Syed Anas Ansar
 
-Zenodo DOI: _to be added_
+Zenodo DOI: [10.5281/zenodo.24758263](https://doi.org/10.5281/zenodo.24758263)
 
 ## How to run
 1. Open the notebook in Google Colab.
