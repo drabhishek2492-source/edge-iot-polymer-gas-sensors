@@ -1,4 +1,4 @@
-# Code and results for: Edge IoT Frameworks for Polymer Sensors
+# Code and results for: Edge IoT Frameworks for Polymer Sensors: Physics-Informed Simulation, Drift-Aware TinyML and Communication Trade-Offs for Conducting-Polymer Chemiresistor Arrays
 
 Authors: Abhishek Kumar, Chetna Shukla, Md Daniyal, Shruti Aggarwal, Syed Anas Ansar
 
