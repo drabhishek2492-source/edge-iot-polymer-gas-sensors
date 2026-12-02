@@ -23,6 +23,7 @@ The dataset is **not** stored in this repository. Please follow the terms on the
 ## Contents
 * `Paper2_Edge_IoT_Polymer_Sensors_Colab.ipynb`: the Colab notebook (simulator, edge models, drift study, TinyML, LoRaWAN, health check and figures).
 * `results/`: result tables (CSV), `results.json` and the figures used in the paper (`results/figures/`, PDF and PNG).
+* figures/make_fig1.py regenerates Figure 1 of the paper (python make_fig1.py)
 * `requirements.txt`: Python packages imported by the code (Colab already provides most of them).
 
 ## Licence
